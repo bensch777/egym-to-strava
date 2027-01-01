@@ -1,4 +1,4 @@
-requests
-python-dotenv
-PyGithub
-garmin-fit-sdk
+requests>=2.32,<3
+python-dotenv>=1.0,<2
+PyGithub>=2.5,<3
+garmin-fit-sdk>=21.200,<22
